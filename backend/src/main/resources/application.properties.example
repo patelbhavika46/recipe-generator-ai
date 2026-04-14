@@ -1,0 +1,31 @@
+# Server
+server.port=8080
+
+# MySQL Database
+spring.datasource.url=jdbc:mysql://localhost:3306/recipedb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.datasource.username=recipe_user
+spring.datasource.password=recipe_pass
+
+# JPA / Hibernate
+spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+# File Upload
+spring.servlet.multipart.enabled=true
+spring.servlet.multipart.max-file-size=10MB
+spring.servlet.multipart.max-request-size=10MB
+
+# OpenAI API — replace with your key
+openai.api.key=YOUR_OPENAI_API_KEY_HERE
+openai.api.base-url=https://api.openai.com/v1
+openai.vision.model=gpt-4o
+openai.chat.model=gpt-4o
+
+# CORS
+app.cors.allowed-origins=http://localhost:3000
+
+# Logging
+logging.level.com.recipe=DEBUG
